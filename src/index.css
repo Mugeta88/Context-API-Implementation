@@ -1,4 +1,4 @@
-/* ===== RESET ===== */
+/* reset */
 * {
   box-sizing: border-box;
   margin: 0;
@@ -6,7 +6,7 @@
   font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
 }
 
-/* ===== THEME VARIABLES ===== */
+/* theme variables */
 .app.light {
   --bg: #f5f5f5;
   --card: #ffffff;
@@ -23,7 +23,7 @@
   --accent: #60a5fa;
 }
 
-/* ===== APP CONTAINER ===== */
+/* app container */
 .app {
   min-height: 100vh;
   background-color: var(--bg);
@@ -34,12 +34,12 @@
   align-items: center;
 }
 
-/* ===== HEADER ===== */
+/* header */
 h1 {
   margin: 1rem 0;
 }
 
-/* ===== BUTTONS ===== */
+/* buttons */
 button {
   background-color: var(--accent);
   color: white;
@@ -59,7 +59,7 @@ button:hover:not(:disabled) {
   opacity: 0.9;
 }
 
-/* ===== INPUTS ===== */
+/* inputs */
 input[type="text"],
 input:not([type]) {
   padding: 0.5rem;
@@ -70,17 +70,17 @@ input:not([type]) {
   color: var(--text);
 }
 
-/* ===== TODO FORM ===== */
+/* todo form */
 form {
   margin-bottom: 1rem;
 }
 
-/* ===== FILTER BUTTONS ===== */
+/* filter buttons */
 div {
   margin-bottom: 1rem;
 }
 
-/* ===== TODO LIST ===== */
+/* todo list */
 ul {
   list-style: none;
   width: 100%;
@@ -90,7 +90,7 @@ ul {
   border-radius: 6px;
 }
 
-/* ===== TODO ITEM ===== */
+/* todo item */
 li {
   display: flex;
   align-items: center;
@@ -107,7 +107,7 @@ li input[type="checkbox"] {
   transform: scale(1.2);
 }
 
-/* ===== EMPTY STATE ===== */
+/* empty state */
 p {
   color: var(--muted);
   margin-top: 1rem;
